@@ -1,69 +1,71 @@
 # Brigelix Reader
 
-Brigelix Reader 是一款 RSS 阅读客户端，帮助你集中订阅、整理和阅读感兴趣的内容。
+**English** | [简体中文](README.zh-CN.md)
 
-本仓库用于发布官方安装包、更新日志和安装说明，不包含客户端源代码。
+Brigelix Reader is an RSS reader that helps you follow, organize, and read the content you care about in one place.
 
-## 功能
+This repository hosts official app releases, release notes, and installation instructions. It does not contain the app's source code.
 
-- RSS 订阅与文章阅读
-- 订阅源分类与管理
-- 阅读状态、收藏与稍后读
-- 本地缓存与离线阅读
-- 登录后的云端同步
-- 浅色、深色及跟随系统主题
+## Features
 
-## 下载
+- RSS subscriptions and article reading
+- Feed organization and management
+- Read status, favorites, and read-later lists
+- Local caching and offline reading
+- Cloud sync when signed in
+- Light, dark, and system themes
 
-👉 [下载 Android 最新正式版](https://github.com/icegrue/BrigelixReader/releases/latest/download/BrigelixReader.apk)
+## Download
 
-📦 [查看所有版本与更新日志](https://github.com/icegrue/BrigelixReader/releases)
+👉 [Download the latest stable release for Android](https://github.com/icegrue/BrigelixReader/releases/latest/download/BrigelixReader.apk)
 
-其他平台的下载信息请访问 [官方网站](https://brigelix.com)。
+📦 [Browse all releases and release notes](https://github.com/icegrue/BrigelixReader/releases)
 
-## Android 安装
+For downloads on other platforms, visit the [official website](https://brigelix.com).
 
-1. 下载最新正式版 APK。
-2. 下载完成后，点击 APK 文件开始安装。
-3. 如果系统提示不允许此来源安装应用，请按系统提示，为当前使用的浏览器或文件管理器授予安装权限。
-4. 完成安装后，打开 Brigelix Reader。
+## Install on Android
 
-安装完成后，可以撤销该来源的安装权限。
+1. Download the latest stable APK.
+2. Open the downloaded APK to start installation.
+3. If Android blocks installation from this source, follow the system prompts to allow your browser or file manager to install apps.
+4. Once installation is complete, open Brigelix Reader.
 
-如果系统明确提示应用存在安全风险，请保留提示截图并联系我们。
+You can revoke the source's installation permission afterward.
 
-## 更新
+If your device explicitly flags the app as a security risk, save a screenshot of the warning and contact us.
 
-客户端发现新版本后，会提供更新提示；你也可以在「关于」中检查更新，或访问本仓库的 Releases 页面。
+## Updates
 
-下载新版 APK 后直接安装，正常覆盖升级无需卸载旧版本。
+The app will notify you when a new version is available. You can also check for updates in **About** or visit this repository's Releases page.
 
-如果提示签名冲突或无法覆盖安装，请先确认已安装版本的来源，并联系我们。请勿为解决安装问题直接卸载，以免丢失尚未同步的本地数据。
+Download and install the new APK to update your existing installation. A normal update does not require uninstalling the previous version.
 
-## 问题反馈
+If you see a signature conflict or cannot install the update over your existing version, check where your installed version came from and contact us. Avoid uninstalling the app to resolve installation problems, as doing so may delete local data that has not been synced.
 
-欢迎通过以下方式反馈问题：
+## Support and Feedback
 
-- [提交 Issue](https://github.com/icegrue/BrigelixReader/issues)
-- 邮箱：support@brigelix.com
+To report a problem:
 
-反馈时请尽量提供：
+- [Open an issue](https://github.com/icegrue/BrigelixReader/issues)
+- Email [support@brigelix.com](mailto:support@brigelix.com)
 
-- 应用版本
-- 设备型号与 Android 版本
-- 问题描述及复现步骤
-- 相关截图或错误提示
+Please include:
 
-请勿在公开 Issue 中提交密码、访问令牌、支付凭证或其他个人敏感信息。
+- App version
+- Device model and Android version
+- A description of the problem and steps to reproduce it
+- Relevant screenshots or error messages
 
-## 官方链接
+Do not post passwords, access tokens, payment receipts, or other sensitive personal information in public issues.
 
-- [官方网站](https://brigelix.com)
-- [隐私政策](https://brigelix.com/privacy)
-- [服务条款](https://brigelix.com/terms)
+## Official Links
 
-## 版权与第三方许可
+- [Website](https://brigelix.com)
+- [Privacy Policy](https://brigelix.com/privacy)
+- [Terms of Service](https://brigelix.com/terms)
 
-Brigelix Reader 保留其专有代码及品牌的相关权利。安装包公开下载不代表客户端源代码开源。
+## Copyright and Third-Party Licenses
 
-客户端使用的第三方组件，遵循各自适用的许可证。
+All rights to Brigelix Reader's proprietary code and branding are reserved. Making app packages available for download does not make the app's source code open source.
+
+Third-party components used by the app are subject to their respective licenses.
